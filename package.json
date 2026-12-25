@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "react-native-paper": "4.9.2",
+    "@expo/vector-icons": "^15.0.2",
+    "@react-navigation/native": "*",
+    "@react-navigation/native-stack": "*",
+    "react-native-screens": "~4.26.0",
+    "react-native-safe-area-context": "~5.7.0",
+    "expo-status-bar": "~56.0.4",
+    "@react-navigation/elements": "*",
+    "@react-native-masked-view/masked-view": "0.3.2"
+  }
+}
